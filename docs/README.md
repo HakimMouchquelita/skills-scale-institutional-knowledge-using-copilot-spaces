@@ -6,6 +6,15 @@ The Project Manager coordinates delivery, schedules, risks, and communications; 
 
 Quality practices include unit tests for new logic, integration tests where applicable, end-to-end smoke tests for critical flows, and CI checks for tests, linting, and security scanning. Releases require acceptance criteria to be met, a rollback or mitigation plan, deployment verification, and follow-up communication; retrospectives turn lessons into owned improvement actions.
 
+## Where to start
+
+Follow the documents in the order that best fits your work:
+
+1. **Orient:** Read the [Project Management Overview](octoacme-project-management-overview.md) for the lifecycle, shared principles, and key artifacts; use [Roles and Personas](octoacme-roles-and-personas.md) to clarify responsibilities.
+2. **Validate and plan:** Use [Project Initiation](octoacme-project-initiation.md) to confirm the need and alignment, then [Project Planning](octoacme-project-planning.md) to define the backlog, milestones, estimates, and Definition of Done.
+3. **Deliver and manage risks:** Refer to [Execution and Tracking](octoacme-execution-and-tracking.md) for day-to-day workflow and [Risk Management and Communication](octoacme-risks-and-communication.md) to monitor dependencies, risks, and stakeholder updates.
+4. **Release and improve:** Use [Release and Deployment](octoacme-release-and-deployment.md) to prepare and verify a release, then [Retrospective and Continuous Improvement](octoacme-retrospective-and-continuous-improvement.md) to capture lessons and track follow-up actions.
+
 ## Process documents
 
 - [Project Management Overview](octoacme-project-management-overview.md) — principles, lifecycle, roles, artifacts, and communication cadence.
